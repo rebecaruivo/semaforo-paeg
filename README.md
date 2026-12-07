@@ -6,7 +6,7 @@
 > |---|---|---|
 > | **Base do projeto** (pré-existente) | Igor Gonçalves ([@Bolodarie](https://github.com/Bolodarie/traffic-lights-pro)) | os 9 primeiros commits, de 04/12/2025 |
 > | **Melhorias e continuidade** (trabalho avaliado) | João Lucas Morais Ortiz | commits de 2026 em diante |
-> | **Avaliação, correção do dataset e alvo** (dez/2026) | Rebeca ([@rebecaruivo](https://github.com/rebecaruivo)) | ver [Revisão de dezembro de 2026](#-revisão-de-dezembro-de-2026-avaliação) |
+> | **Avaliação, correção do dataset e fine-tuning** | Rebeca ([@rebecaruivo](https://github.com/rebecaruivo)) | ver [Revisão de dezembro de 2026](#-revisão-de-dezembro-de-2026-avaliação) |
 >
 > Detalhes na seção [Contribuições de João Lucas Morais Ortiz](#-contribuições-de-joão-lucas-morais-ortiz) no fim deste arquivo.
 
